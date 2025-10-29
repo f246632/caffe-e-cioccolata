@@ -1,0 +1,28 @@
+{
+  "google_rating": "4.7/5",
+  "total_reviews": "31+",
+  "yelp_rating": "5.0/5",
+  "reviews": [
+    {
+      "author": "Verified Customer",
+      "rating": 5,
+      "text": "Small café with rustic charm with the best coffee in town and delicious ciabatta. The atmosphere is super friendly and cosy.",
+      "date": "2024",
+      "source": "Google/Foursquare"
+    },
+    {
+      "author": "Berlin Local",
+      "rating": 5,
+      "text": "Best coffee drinks in Berlin, no question. This is a great place for a light breakfast with outstanding coffee. Perfect little Italian caffè!",
+      "date": "2024",
+      "source": "RestaurantGuru"
+    },
+    {
+      "author": "Coffee Enthusiast",
+      "rating": 5,
+      "text": "Real Italian espresso, delicious ciabatta sandwiches, and they have a wall filled with various delicious things imported from Italy. The caprese ciabatta is highly recommended!",
+      "date": "2024",
+      "source": "Yelp"
+    }
+  ]
+}

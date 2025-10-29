@@ -1,0 +1,95 @@
+{
+  "categories": [
+    {
+      "name": "Coffee & Espresso",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Authentic Italian espresso",
+          "price": "€2.50"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Classic Italian cappuccino with perfect foam",
+          "price": "€3.50"
+        },
+        {
+          "name": "Caffè Latte",
+          "description": "Smooth and creamy coffee with milk",
+          "price": "€3.80"
+        },
+        {
+          "name": "Macchiato",
+          "description": "Espresso marked with a dash of foamed milk",
+          "price": "€2.80"
+        }
+      ]
+    },
+    {
+      "name": "Ciabatta & Panini",
+      "items": [
+        {
+          "name": "Caprese Ciabatta",
+          "description": "Fresh mozzarella, tomatoes, basil, olive oil",
+          "price": "€5.50",
+          "featured": true
+        },
+        {
+          "name": "Panini with Tomato & Parmesan",
+          "description": "Grilled panini with fresh tomatoes and aged Parmesan",
+          "price": "€5.00"
+        },
+        {
+          "name": "Prosciutto Ciabatta",
+          "description": "Italian cured ham with fresh arugula",
+          "price": "€6.50"
+        }
+      ]
+    },
+    {
+      "name": "Pastries & Sweets",
+      "items": [
+        {
+          "name": "Chocolate Croissant",
+          "description": "Homemade chocolate croissant with almond shavings",
+          "price": "€3.50",
+          "featured": true
+        },
+        {
+          "name": "Homemade Cakes",
+          "description": "Daily selection of freshly baked Italian cakes",
+          "price": "€4.00"
+        },
+        {
+          "name": "Biscotti",
+          "description": "Traditional Italian almond cookies",
+          "price": "€2.50"
+        }
+      ]
+    },
+    {
+      "name": "Italian Specialties",
+      "items": [
+        {
+          "name": "Olive Oil from Sicily",
+          "description": "Premium extra virgin olive oil, available for purchase",
+          "price": "Market Price"
+        },
+        {
+          "name": "Italian Import Selection",
+          "description": "Various authentic Italian products and delicacies",
+          "price": "Varies"
+        }
+      ]
+    }
+  ],
+  "features": [
+    "Große Auswahl an Teesorten (Wide selection of teas)",
+    "Guter Kaffee (Great coffee)",
+    "Frühstück (Breakfast)",
+    "Outdoor seating available",
+    "Takeout available",
+    "Authentic Italian products"
+  ],
+  "price_range": "€1-10 per person"
+}
